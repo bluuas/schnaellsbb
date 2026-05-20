@@ -1,4 +1,11 @@
 .root{font-family:Inter, system-ui, Arial, sans-serif;color:#222}
+.app-title{font-size:1.6rem;margin-bottom:1rem}
+.app-subtitle::before{content:" \2014 "}
+@media(max-width:520px){
+  .app-title{font-size:1.3rem;display:flex;flex-direction:column;gap:2px}
+  .app-subtitle{display:block;font-size:.85rem;font-weight:400;color:#556}
+  .app-subtitle::before{content:""}
+}
 body{background:linear-gradient(180deg,#f5f7fb,white);font-family:Inter, system-ui, Arial, sans-serif}
 .container{max-width:1000px;margin:2rem auto;padding:1rem}
 .searchForm{background:#fff;padding:1rem;border-radius:10px;box-shadow:0 6px 18px rgba(20,30,60,0.08)}

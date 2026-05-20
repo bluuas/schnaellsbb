@@ -201,7 +201,7 @@ export default function App() {
 
   return (
     <div className="container">
-      <h1>schnaellSBB — run-for-it train transfers</h1>
+      <h1 className="app-title">schnaellSBB<span className="app-subtitle">run-for-it train transfers</span></h1>
       <form onSubmit={handleSearch} className="searchForm">
         <label>
           <span className="field-label">From</span>

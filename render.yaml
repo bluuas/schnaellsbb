@@ -1,0 +1,10 @@
+services:
+  - type: static
+    name: schnaell-sbb
+    env: static
+    branch: main
+    buildCommand: "npm ci && npm run build"
+    publishPath: dist
+    regions:
+      - oregon
+    plan: free

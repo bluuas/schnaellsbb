@@ -1,0 +1,9 @@
+node_modules/
+server.log
+.env
+.DS_Store
+.vscode/
+coverage/
+npm-debug.log*
+package-lock.json
+dist/

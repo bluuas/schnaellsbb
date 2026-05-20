@@ -1,4 +1,7 @@
 .root{font-family:Inter, system-ui, Arial, sans-serif;color:#222}
+.app-footer{text-align:center;margin-top:2rem;padding:1rem 0;color:#aab}
+.app-footer a{color:#aab;display:inline-flex;align-items:center;transition:color 150ms}
+.app-footer a:hover{color:#445}
 .app-title{font-size:1.6rem;margin-bottom:1rem}
 .app-subtitle::before{content:" \2014 "}
 @media(max-width:520px){
